@@ -481,7 +481,7 @@ a:hover { color: var(--color-accent-700); }
 .h2-metodo { max-width: 760px; margin-bottom: min(clamp(40px, 4.5vw, 64px), 5vh); }
 .passos {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: clamp(32px, 3.9vw, 56px);
   max-width: 1180px;
 }
@@ -503,13 +503,15 @@ a:hover { color: var(--color-accent-700); }
    10. Alunos
    -------------------------------------------------------------------------- */
 .section-alunos { padding-block: 24px var(--section-gap); }
+/* Sete depoimentos: as linhas ficam mais juntas que o vão entre as colunas */
+.grid-alunos { gap: clamp(30px, 3.2vw, 48px) clamp(48px, 6.7vw, 96px); }
 .depoimento { margin: 0; }
 .depoimento p {
   font-family: var(--font-heading);
   font-style: italic;
-  font-size: clamp(22px, 2.3vw, 30px);
-  line-height: 1.32;
-  margin: 0 0 20px;
+  font-size: clamp(19px, 1.7vw, 23px);
+  line-height: 1.38;
+  margin: 0 0 14px;
   text-wrap: pretty;
 }
 .depoimento footer { font-size: 16px; color: var(--ink-78); }

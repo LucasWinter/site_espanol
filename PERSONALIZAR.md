@@ -186,9 +186,14 @@ aprovada. Para ativar:
 Todo o texto que aparece no site está dentro do `index.html` e pode ser editado
 diretamente — cuidado apenas para não apagar as marcações `<p>`, `<h2>`, etc.
 
-Os depoimentos de alunos ("Marina C." e "Rafael T.") vieram do design de
-aprovação. **Confirme se são reais antes de publicar** — se não forem, troque por
-depoimentos verdadeiros ou retire a seção.
+Os **7 depoimentos** da seção "Alunos" são reais, enviados pelos próprios
+alunos. Foram apenas **encurtados** para caber na página — nenhuma palavra foi
+acrescentada. Os que chegaram em espanhol ficaram em espanhol de propósito:
+mostram o aluno escrevendo no idioma.
+
+Para acrescentar outro depoimento, copie um bloco `<blockquote class="depoimento">`
+inteiro e troque o texto e o nome. Se o depoimento estiver em espanhol, mantenha
+o `lang="es"` na linha do `<p>`; se estiver em português, apague esse `lang="es"`.
 
 O parágrafo de apresentação da seção "Sobre" está **genérico de propósito**: não
 cita formação, tempo de experiência nem cidade, porque esses dados ainda não
