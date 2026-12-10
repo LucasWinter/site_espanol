@@ -445,7 +445,7 @@ a:hover { color: var(--color-accent-700); }
   color: var(--ink-78);
 }
 .lista li { display: flex; gap: 12px; }
-.lista li span { color: var(--olive); flex: none; }
+.lista li > span[aria-hidden="true"] { color: var(--olive); flex: none; }
 
 /* --------------------------------------------------------------------------
    8. Para quem

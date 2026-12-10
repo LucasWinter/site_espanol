@@ -6,8 +6,11 @@ publicar a versão final está listado aqui, com o arquivo e o que procurar.
 Já estão **corretos** no site: o WhatsApp, o perfil do Instagram e os 3 posts
 que aparecem no final da página.
 
-Ainda são **exemplos e precisam ser trocados**: o e-mail, as imagens (retrato,
-ambiente de aula e logo) e o endereço do site.
+O **logo** colorido já está no site (cabeçalho, rodapé e ícone da aba), e as
+informações das aulas vieram do informativo do curso.
+
+Ainda são **exemplos e precisam ser trocados**: o e-mail, o retrato da
+professora e o endereço do site.
 
 ---
 
@@ -114,15 +117,15 @@ tempo de abertura da página não é afetado.
 
 | Arquivo atual | Onde aparece | Arquivo ideal |
 | --- | --- | --- |
-| `logo.svg` | Cabeçalho, rodapé **e** ícone da aba | Logo oficial, **colorido**, fundo transparente |
+| `logo.png` | Cabeçalho, rodapé **e** ícone da aba | Já é o logo oficial colorido, fundo transparente |
 | `retrato-professora.svg` | Topo da página, à direita | Retrato **vertical** da Betina, luz natural |
 | `cuia_site1.svg` | Seção "Sobre" | Já é a ilustração aprovada da cuia com livros |
 
-**Logo:** o arquivo `logo.svg` que está no site hoje ficou **todo preto** — a
-conversão para vetor perdeu o verde e o terracota. Substitua por uma versão
-colorida (SVG do arquivo original, ou PNG com fundo transparente) usando o mesmo
-nome, e ele troca sozinho nos 3 lugares. Se for `.png`, salve como `logo.png` e
-troque as **3** aparições de `logo.svg` no `index.html`.
+**Logo:** já está resolvido. O logo colorido foi tirado da primeira página do
+informativo do curso, com o fundo removido, e hoje aparece nos 3 lugares
+(cabeçalho, rodapé e ícone da aba). Se um dia quiser trocar por um arquivo de
+melhor qualidade, salve com o mesmo nome (`logo.png`), na pasta `assets/img/`, e
+ele troca sozinho nos 3 lugares.
 
 Os arquivos de hoje são desenhos de exemplo. Para trocar:
 
@@ -198,3 +201,13 @@ o `lang="es"` na linha do `<p>`; se estiver em português, apague esse `lang="es
 O parágrafo de apresentação da seção "Sobre" está **genérico de propósito**: não
 cita formação, tempo de experiência nem cidade, porque esses dados ainda não
 foram confirmados. Reescreva com os dados verdadeiros quando quiser.
+
+As informações das aulas (1 hora pelo Google Meet, as quatro habilidades, o
+livro *Aula Internacional Plus*, a pasta no Google Drive, os pacotes trimestral,
+semestral e anual, o pagamento até o dia 10, as taxas que não existem e a regra
+de remarcação com 24 horas) foram tiradas do informativo do curso. Se alguma
+regra mudar, o texto precisa mudar junto.
+
+**Os valores não estão no site.** Os preços dos pacotes existem no informativo,
+mas ficaram de fora da página de propósito: publicar preço é uma decisão de
+negócio. Se quiser mostrar, me avise que eu monto a tabela.
