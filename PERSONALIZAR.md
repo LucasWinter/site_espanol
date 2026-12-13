@@ -189,7 +189,7 @@ aprovada. Para ativar:
 Todo o texto que aparece no site está dentro do `index.html` e pode ser editado
 diretamente — cuidado apenas para não apagar as marcações `<p>`, `<h2>`, etc.
 
-Os **7 depoimentos** da seção "Alunos" são reais, enviados pelos próprios
+Os **10 depoimentos** da seção "Alunos" são reais, enviados pelos próprios
 alunos. Foram apenas **encurtados** para caber na página — nenhuma palavra foi
 acrescentada. Os que chegaram em espanhol ficaram em espanhol de propósito:
 mostram o aluno escrevendo no idioma.
